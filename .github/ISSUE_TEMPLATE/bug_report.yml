@@ -1,0 +1,26 @@
+name: 缺陷报告
+description: 使用最小脱敏样例报告识别、规划、执行或回放异常
+title: '[Bug]: '
+labels: [bug]
+body:
+  - type: textarea
+    id: behavior
+    attributes:
+      label: 实际行为与预期行为
+      description: 如果执行器主动停手，请提供不含隐私的停手原因。
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: 如何离线复现
+      description: 提供命令、合成盘面或脱敏的最小日志片段，不要上传完整运行目录、真实截图或凭据。
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: 版本、操作系统与 Python 版本
+      placeholder: 'main commit SHA / Windows 11 / Python 3.11'
+    validations:
+      required: true
